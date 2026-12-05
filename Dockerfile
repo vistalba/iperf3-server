@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.24.4
 
 LABEL org.opencontainers.image.authors="vistalba"
 
